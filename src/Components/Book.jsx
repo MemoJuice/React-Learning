@@ -1,9 +1,17 @@
-const Book = ({title, author}) => {
-
+const Book = ({data, children}) => {
+//JS
+    console.log(data);
+//JSX
   return (
-    <div>Book.....
-        {title} ---- author : {author}
+    <div>
+        {data.map((el,i) => {
+
+            return (
+                <h1 key={i}>{el.name}</h1>
+            )
+        })}
     </div>
-  )
-}
+  );
+};
+
 export default Book
