@@ -1,17 +1,18 @@
-const Book = ({data, children}) => {
-//JS
-    console.log(data);
-//JSX
+
+//data is [Value, Index, Array]
+const Book = ({data}) => {
+    //JS
+
+    //JSX
   return (
     <div>
-        {data.map((el,i) => {
-
+        {data.map((item)=> {
             return (
-                <h1 key={i}>{el.name}</h1>
+                <li key={item.id}>{item.name}</li>
             )
         })}
     </div>
-  );
-};
+  )
+}
 
 export default Book
