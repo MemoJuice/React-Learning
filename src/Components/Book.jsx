@@ -1,4 +1,3 @@
-
 //data is [Value, Index, Array]
 const Book = ({data}) => {
     //JS

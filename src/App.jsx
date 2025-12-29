@@ -1,29 +1,18 @@
-import Title from './Components/Title'
-import Book from './Components/Book'
+import { useState } from "react";
 
-const App = () => {
+const App = () => {0
+// JS
+  const [msg, setMsg] = useState("HELLO !!")
+  const hdShow = () => {
+    setMsg("Hi , EM DEV")
+  };
 
-  const user = [
-    { id: 1, name: "EM"},
-    { id: 2, name: "MEEN"}
-  ]
-
+//JSX
   return (
-    <div>
-      <Title
-      name="Easy React"
-      price={500}
-      />
-
-      <Book data={user}>
-        <p>
-          Para.....
-          <span>price</span>
-        </p>
-        <button>Submit</button>
-      </Book>
+    <div>{msg}
+    <button onClick={hdShow}>Submit!!</button>
     </div>
-  );
+  )
 };
 
-export default App;
+export default App
