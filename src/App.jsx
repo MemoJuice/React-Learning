@@ -1,18 +1,19 @@
-import { useState } from "react";
+import FormInput from "./Components/FormInput";
+import ListBasic from "./Components/ListBasic";
 
-const App = () => {0
-// JS
-  const [msg, setMsg] = useState("HELLO !!")
-  const hdShow = () => {
-    setMsg("Hi , EM DEV")
-  };
+const App = () => {
 
-//JSX
+      const users = [
+        {id: 1, name: "DEV"},
+        {id: 2, name: "POTAE"}
+    ];
+
   return (
-    <div>{msg}
-    <button onClick={hdShow}>Submit!!</button>
+    <div>
+      <FormInput/>
+      <ListBasic EM={users} />
     </div>
   )
-};
+}
 
 export default App
